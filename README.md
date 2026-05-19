@@ -14,7 +14,7 @@ Report civic issues, track government budgets, engage in community forums, and r
 [![PostGIS](https://img.shields.io/badge/PostGIS-3.4-5CAE58)](https://postgis.net/)
 [![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)](https://docs.docker.com/compose/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![License](https://img.shields.io/badge/License-ISC-blue.svg)](LICENSE)
+
 
 </div>
 
@@ -396,12 +396,6 @@ Contributions are welcome! To get started:
 5. **Open** a Pull Request
 
 Please ensure your code follows the existing code style and includes appropriate comments.
-
----
-
-## 📄 License
-
-This project is licensed under the **ISC License** — see the [LICENSE](LICENSE) file for details.
 
 ---
 
