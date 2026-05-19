@@ -33,7 +33,6 @@ Report civic issues, track government budgets, engage in community forums, and r
 - [🌐 Internationalization (i18n)](#-internationalization-i18n)
 - [👥 User Roles](#-user-roles)
 - [🤝 Contributing](#-contributing)
-- [📄 License](#-license)
 
 ---
 
